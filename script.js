@@ -71,6 +71,224 @@ const projects = [
   }
 ];
 
+
+const evidenceByProject = {
+  "iocs": [
+    {
+      "src": "assets/evidence/image8.jpg",
+      "caption": "SS of hosts and their communication count"
+    },
+    {
+      "src": "assets/evidence/image18.jpg",
+      "caption": "SS of resolved IP address"
+    },
+    {
+      "src": "assets/evidence/image30.jpg",
+      "caption": "SS of NIDS Alert summary on SQL injection attacks"
+    },
+    {
+      "src": "assets/evidence/image3.jpg",
+      "caption": "SS of NIDS Alert summary of Cobalt Strike connections"
+    },
+    {
+      "src": "assets/evidence/image24.jpg",
+      "caption": "SS of command-line info for suspicious IP"
+    },
+    {
+      "src": "assets/evidence/image42.jpg",
+      "caption": "SS of the two well-known ports used by 23.57.96.98."
+    },
+    {
+      "src": "assets/evidence/image17.jpg",
+      "caption": "SS of TCP conversations between 52.85.10.88 and 77.93.199.29 with 172.16.10.8 on port 3389 (RDP)."
+    },
+    {
+      "src": "assets/evidence/image12.jpg",
+      "caption": "SS of RDP Cookie showing target username “user”"
+    },
+    {
+      "src": "assets/evidence/image36.jpg",
+      "caption": "SS of web scanner port scanning to 172.16.10.1 and 172.16.10.8"
+    },
+    {
+      "src": "assets/evidence/image15.jpg",
+      "caption": "SS of log entries between 23.57.69.98 and 172.16.10.10"
+    },
+    {
+      "src": "assets/evidence/image13.jpg",
+      "caption": "SS of log entries between 23.57.69.98 and 172.16.10.8"
+    },
+    {
+      "src": "assets/evidence/image26.jpg",
+      "caption": "SS of fake.admin"
+    },
+    {
+      "src": "assets/evidence/image22.jpg",
+      "caption": "SS of number of hits and first failed login attempt on Jan 13, 12:54"
+    },
+    {
+      "src": "assets/evidence/image37.jpg",
+      "caption": "SS of the hour the highest peak occurs on Timelion"
+    },
+    {
+      "src": "assets/evidence/image33.jpg",
+      "caption": "SS of identifying the protocol used by the attacker via the web server"
+    },
+    {
+      "src": "assets/evidence/image32.jpg",
+      "caption": "SS of file requests created"
+    },
+    {
+      "src": "assets/evidence/image49.jpg",
+      "caption": "SS of unexpected IOC (.zip)"
+    },
+    {
+      "src": "assets/evidence/image29.jpg",
+      "caption": "SS of account used to compromise workstations"
+    }
+  ],
+  "network": [
+    {
+      "src": "assets/evidence/image14.jpg",
+      "caption": "Incident analysis evidence and final verdict"
+    },
+    {
+      "src": "assets/evidence/image46.jpg",
+      "caption": "Repeated SYN traffic toward an internal host"
+    },
+    {
+      "src": "assets/evidence/image40.jpg",
+      "caption": "TCP responses between source and target hosts"
+    },
+    {
+      "src": "assets/evidence/image45.jpg",
+      "caption": "Targeted internal computer addresses"
+    },
+    {
+      "src": "assets/evidence/image25.jpg",
+      "caption": "FTP login and successful access evidence"
+    },
+    {
+      "src": "assets/evidence/image19.jpg",
+      "caption": "Files observed during the FTP transfer"
+    }
+  ],
+  "pivoting": [
+    {
+      "src": "assets/evidence/image43.jpg",
+      "caption": "SS of surface-level port scan"
+    },
+    {
+      "src": "assets/evidence/image2.jpg",
+      "caption": "SS of intrusive scan"
+    },
+    {
+      "src": "assets/evidence/image28.jpg",
+      "caption": "SS of smbclient MyShare access"
+    },
+    {
+      "src": "assets/evidence/image10.jpg",
+      "caption": "SS of creating the PDF payload using Metasploit"
+    },
+    {
+      "src": "assets/evidence/image39.jpg",
+      "caption": "SS of using the put command to insert the malicious PDF file into the target machine"
+    },
+    {
+      "src": "assets/evidence/image16.jpg",
+      "caption": "SS of setting up and starting the multi/handler to establish a connection back to the target system"
+    },
+    {
+      "src": "assets/evidence/image23.jpg",
+      "caption": "SS of triggering the payload file on the target system"
+    },
+    {
+      "src": "assets/evidence/image1.jpg",
+      "caption": "SS of established reverse shell connection to the target system"
+    },
+    {
+      "src": "assets/evidence/image44.jpg",
+      "caption": "SS of background use and autoroute setup"
+    },
+    {
+      "src": "assets/evidence/image4.jpg",
+      "caption": "SS of tcp port scan result"
+    },
+    {
+      "src": "assets/evidence/image41.jpg",
+      "caption": "SS of shell creation and credential discovery"
+    },
+    {
+      "src": "assets/evidence/image5.jpg",
+      "caption": "SS of arp –a showing the IPs of both servers"
+    },
+    {
+      "src": "assets/evidence/image20.jpg",
+      "caption": "SS of Windows net use command usage to connect from Target A shell to Target B"
+    },
+    {
+      "src": "assets/evidence/image9.jpg",
+      "caption": "SS of web.config.txt on AdminUser\\Documents folder"
+    },
+    {
+      "src": "assets/evidence/image38.jpg",
+      "caption": "SS of copying the file from the Public folder of the Target B machine to the Target A machine"
+    },
+    {
+      "src": "assets/evidence/image47.jpg",
+      "caption": "SS of customer_data.csv file download"
+    },
+    {
+      "src": "assets/evidence/image48.jpg",
+      "caption": "SS of retrieved customer data"
+    }
+  ],
+  "sql": [
+    {
+      "src": "assets/evidence/image51.jpg",
+      "caption": "Sql evidence screenshot 46"
+    },
+    {
+      "src": "assets/evidence/image52.jpg",
+      "caption": "Sql evidence screenshot 47"
+    },
+    {
+      "src": "assets/evidence/image50.jpg",
+      "caption": "Sql evidence screenshot 48"
+    },
+    {
+      "src": "assets/evidence/image34.jpg",
+      "caption": "Sql evidence screenshot 49"
+    },
+    {
+      "src": "assets/evidence/image6.jpg",
+      "caption": "Sql evidence screenshot 50"
+    }
+  ],
+  "linux": [
+    {
+      "src": "assets/evidence/image35.jpg",
+      "caption": "Linux evidence screenshot 51"
+    },
+    {
+      "src": "assets/evidence/image7.jpg",
+      "caption": "Linux evidence screenshot 52"
+    },
+    {
+      "src": "assets/evidence/image54.jpg",
+      "caption": "Linux evidence screenshot 53"
+    },
+    {
+      "src": "assets/evidence/image53.jpg",
+      "caption": "Linux evidence screenshot 54"
+    },
+    {
+      "src": "assets/evidence/image55.jpg",
+      "caption": "Linux evidence screenshot 55"
+    }
+  ]
+};
+
 const projectGrid = document.getElementById("projectGrid");
 const modal = document.getElementById("projectModal");
 const modalContent = document.getElementById("modalContent");
@@ -97,12 +315,11 @@ function openProject(id, trigger){
   lastFocused = trigger || document.activeElement;
   const actions = project.actions.map(item=>`<li>${escapeHtml(item)}</li>`).join("");
   const skills = project.skills.map(item=>`<span>${escapeHtml(item)}</span>`).join("");
-  const evidence = project.evidence.map((item,index)=>`
-    <div class="evidence-placeholder">
-      <b>EVIDENCE ${String(index+1).padStart(2,"0")}</b>
-      <span>${escapeHtml(item)}</span>
-      <code>SCREENSHOT / FILE PLACEHOLDER</code>
-    </div>`).join("");
+  const evidence = (evidenceByProject[project.id] || []).map((item,index)=>`
+    <a class="evidence-thumb" href="${escapeHtml(item.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open screenshot: ${escapeHtml(item.caption)}">
+      <img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.caption)}" loading="lazy">
+      <span><b>${String(index+1).padStart(2,"0")}</b>${escapeHtml(item.caption)} <i>↗</i></span>
+    </a>`).join("");
   modalContent.innerHTML = `
     <div class="modal-eyebrow">CASE STUDY / ${project.number} &nbsp;·&nbsp; ${escapeHtml(project.category)}</div>
     <h2 class="modal-title" id="modalTitle">${escapeHtml(project.title)}</h2>
@@ -115,12 +332,12 @@ function openProject(id, trigger){
       <section class="detail-block"><h3>04 / Skills developed</h3><div class="tool-chips">${skills}</div></section>
       <section class="detail-block"><h3>05 / Outcome</h3><p>${escapeHtml(project.outcome)}</p></section>
       <section class="detail-block full"><h3>06 / Real-world relevance</h3><p>${escapeHtml(project.relevance)}</p></section>
-      <section class="detail-block full"><h3>07 / Evidence &amp; documentation</h3><p>Evidence areas are provided below. Replace each placeholder with a screenshot, report or documentation file before publishing.</p><div class="evidence-grid">${evidence}</div></section>
+      <section class="detail-block full"><h3>07 / Evidence &amp; documentation</h3><p>Original screenshots extracted from your portfolio document. Select any image to view it at full size.</p><div class="evidence-grid">${evidence}</div></section>
     </div>
     <div class="modal-actions">
       <span class="placeholder-link">${escapeHtml(project.repo)}</span>
       <span class="placeholder-link">${escapeHtml(project.writeup)}</span>
-      <span class="placeholder-link">PLACEHOLDER — add technical documentation URL</span>
+      <span class="placeholder-link">Technical documentation — add link when published</span>
     </div>
     <p class="modal-disclaimer">Only publish evidence you are authorized to share. Redact usernames, credentials, public IPs or other sensitive details where appropriate. Lab exercises should be clearly identified as lab work.</p>`;
   modal.classList.add("open");
