@@ -96,11 +96,11 @@ const evidenceByProject = {
     },
     {
       "src": "assets/evidence/image42.jpg",
-      "caption": "SS of the two well-known ports used by 23.57.96.98."
+      "caption": "SS of the two well-known ports used by suspicious IP"
     },
     {
       "src": "assets/evidence/image17.jpg",
-      "caption": "SS of TCP conversations between 52.85.10.88 and 77.93.199.29 with 172.16.10.8 on port 3389 (RDP)."
+      "caption": "SS of TCP conversations between two external IPs with internal IP on port 3389 (RDP)."
     },
     {
       "src": "assets/evidence/image12.jpg",
@@ -108,15 +108,15 @@ const evidenceByProject = {
     },
     {
       "src": "assets/evidence/image36.jpg",
-      "caption": "SS of web scanner port scanning to 172.16.10.1 and 172.16.10.8"
+      "caption": "SS of web scanner port scanning to internal IPs"
     },
     {
       "src": "assets/evidence/image15.jpg",
-      "caption": "SS of log entries between 23.57.69.98 and 172.16.10.10"
+      "caption": "SS of log entries between suspicious IP and internal IP"
     },
     {
       "src": "assets/evidence/image13.jpg",
-      "caption": "SS of log entries between 23.57.69.98 and 172.16.10.8"
+      "caption": "SS of log entries between suspicious IP and internal IP"
     },
     {
       "src": "assets/evidence/image26.jpg",
@@ -245,46 +245,50 @@ const evidenceByProject = {
   ],
   "sql": [
     {
+      "src": "assets/evidence/image31.jpg",
+      "caption": "SS of retrieving after-hours failed login attempts"
+    },
+    {
       "src": "assets/evidence/image51.jpg",
-      "caption": "Sql evidence screenshot 46"
+      "caption": "SS of retrieving login attempts on specific dates"
     },
     {
       "src": "assets/evidence/image52.jpg",
-      "caption": "Sql evidence screenshot 47"
+      "caption": "SS of retrieving login attempts outside of Mexico"
     },
     {
       "src": "assets/evidence/image50.jpg",
-      "caption": "Sql evidence screenshot 48"
+      "caption": "SS of retrieving employees info in the Marketing department located in the East building"
     },
     {
       "src": "assets/evidence/image34.jpg",
-      "caption": "Sql evidence screenshot 49"
+      "caption": "SS of retrieving employees info in the Finance or Sales department"
     },
     {
       "src": "assets/evidence/image6.jpg",
-      "caption": "Sql evidence screenshot 50"
+      "caption": "SS of retrieving all employees info not in IT"
     }
   ],
   "linux": [
     {
       "src": "assets/evidence/image35.jpg",
-      "caption": "Linux evidence screenshot 51"
+      "caption": "SS of checking file and directory details/permissions"
     },
     {
       "src": "assets/evidence/image7.jpg",
-      "caption": "Linux evidence screenshot 52"
+      "caption": "SS of changing file permissions on project_k.txt"
     },
     {
       "src": "assets/evidence/image54.jpg",
-      "caption": "Linux evidence screenshot 53"
+      "caption": "SS of changing file permissions on project_m.txt"
     },
     {
       "src": "assets/evidence/image53.jpg",
-      "caption": "Linux evidence screenshot 54"
+      "caption": "SS of changing file permissions on a hidden file"
     },
     {
       "src": "assets/evidence/image55.jpg",
-      "caption": "Linux evidence screenshot 55"
+      "caption": "SS of changing directory permissions"
     }
   ]
 };
