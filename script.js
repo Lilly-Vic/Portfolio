@@ -9,9 +9,9 @@ const projects = [
     skills:["PCAP analysis","SIEM log exploration","IOC identification","Threat hunting","Event correlation","Incident documentation"],
     outcome:"Produced a structured investigation report with evidence, analysis, a final verdict and recommendations. The analysis indicated an initial web-server compromise, lateral movement using SMB and administrative credentials, suspicious account activity, data transfer and ransomware deployment as the likely final objective.",
     relevance:"This exercise reflects core SOC investigation work: triaging alerts, validating indicators across data sources, building an incident timeline, identifying affected assets and communicating findings with supporting evidence.",
-    evidence:["Kibana host communication and NIDS alert views","Wireshark resolved addresses and conversation analysis","RDP / Windows event and SMB file-request evidence","Investigation report and final analysis"],
-    writeup:"PLACEHOLDER — add a public investigation write-up URL",
-    repo:"PLACEHOLDER — add GitHub repository URL"
+    evidence:["Kibana host communication and NIDS alert views","Wireshark resolved addresses and conversation analysis","RDP / Windows event and SMB file-request evidence","Investigation report and final analysis"]
+    //writeup:"PLACEHOLDER — add a public investigation write-up URL",
+    //repo:"PLACEHOLDER — add GitHub repository URL"
   },
   {
     id:"network", number:"02", category:"NETWORK ANALYSIS", title:"Network Traffic Analysis",
@@ -23,9 +23,9 @@ const projects = [
     skills:["Packet inspection","TCP analysis","Traffic pattern recognition","Protocol analysis","Evidence documentation"],
     outcome:"Identified suspicious traffic patterns, targeted internal addresses, successful access attempts and files transferred in the captured activity.",
     relevance:"Packet analysis helps analysts validate network alerts, identify scanning or denial-of-service patterns, investigate unusual connections and establish what systems or resources may have been affected.",
-    evidence:["Wireshark packet list showing repeated SYN traffic","TCP conversation and RST / ACK response evidence","FTP login attempts and successful session evidence","Captured file-transfer activity"],
-    writeup:"PLACEHOLDER — add a network analysis write-up URL",
-    repo:"PLACEHOLDER — add PCAP or analysis repository URL"
+    evidence:["Wireshark packet list showing repeated SYN traffic","TCP conversation and RST / ACK response evidence","FTP login attempts and successful session evidence","Captured file-transfer activity"]
+    //writeup:"PLACEHOLDER — add a network analysis write-up URL",
+    //repo:"PLACEHOLDER — add PCAP or analysis repository URL"
   },
   {
     id:"pivoting", number:"03", category:"OFFENSIVE SECURITY LAB", title:"Social Engineering, Payloads & Network Pivoting",
@@ -37,9 +37,9 @@ const projects = [
     skills:["Network reconnaissance","Service enumeration","SMB assessment","Metasploit lab workflow","Pivoting concepts","Access-control awareness"],
     outcome:"The lab demonstrated initial access through a file-sharing weakness, a pivot into the internal network and access to a second system's administrative share and sample data.",
     relevance:"Understanding attack paths helps defenders prioritize exposed services, restrict file-share permissions, protect credentials, monitor lateral movement and reinforce security awareness. The exercise was performed in a controlled learning lab.",
-    evidence:["Nmap surface-level and service scan screenshots","SMB share enumeration evidence","Lab session and pivoting configuration screenshots","Sample data access evidence and project report"],
-    writeup:"PLACEHOLDER — add a lab report / write-up URL",
-    repo:"PLACEHOLDER — add GitHub repository URL"
+    evidence:["Nmap surface-level and service scan screenshots","SMB share enumeration evidence","Lab session and pivoting configuration screenshots","Sample data access evidence and project report"]
+    //writeup:"PLACEHOLDER — add a lab report / write-up URL",
+    //repo:"PLACEHOLDER — add GitHub repository URL"
   },
   {
     id:"sql", number:"04", category:"SECURITY DATA INVESTIGATION", title:"Security Log Analysis with SQL",
@@ -51,9 +51,9 @@ const projects = [
     skills:["SQL querying","Filtering and pattern matching","Security log review","Data investigation","Attention to detail"],
     outcome:"Retrieved targeted login and employee records from two tables and documented how SQL conditions can narrow a dataset to answer security-related questions.",
     relevance:"Analysts use query skills to investigate authentication patterns, filter large datasets, identify unusual activity and support operational decisions with evidence.",
-    evidence:["MariaDB query output for after-hours failed logins","Date-range and country-filter query results","Employee department and location query results","PLACEHOLDER — add screenshots or query notes"],
-    writeup:"PLACEHOLDER — add a SQL investigation write-up URL",
-    repo:"PLACEHOLDER — add GitHub repository URL"
+    evidence:["MariaDB query output for after-hours failed logins","Date-range and country-filter query results","Employee department and location query results","PLACEHOLDER — add screenshots or query notes"]
+    //writeup:"PLACEHOLDER — add a SQL investigation write-up URL",
+    //repo:"PLACEHOLDER — add GitHub repository URL"
   },
   {
     id:"linux", number:"05", category:"LINUX SECURITY", title:"Linux File Permissions & Access Control",
@@ -65,9 +65,9 @@ const projects = [
     skills:["Linux command line","Permission analysis","chmod","Least privilege","Access control"],
     outcome:"Updated file and directory permissions to match the exercise's access requirements and verified the changes using Linux listing commands.",
     relevance:"Correct filesystem permissions reduce unauthorized access, limit accidental modification and support least-privilege controls on Linux systems.",
-    evidence:["ls -la directory inspection screenshot","chmod permission-change screenshots","Post-change permission verification","PLACEHOLDER — add a short technical note"],
-    writeup:"PLACEHOLDER — add a Linux permissions write-up URL",
-    repo:"PLACEHOLDER — add GitHub repository URL"
+    evidence:["ls -la directory inspection screenshot","chmod permission-change screenshots","Post-change permission verification","PLACEHOLDER — add a short technical note"]
+    //writeup:"PLACEHOLDER — add a Linux permissions write-up URL",
+    //repo:"PLACEHOLDER — add GitHub repository URL"
   }
 ];
 
@@ -336,14 +336,14 @@ function openProject(id, trigger){
       <section class="detail-block"><h3>04 / Skills developed</h3><div class="tool-chips">${skills}</div></section>
       <section class="detail-block"><h3>05 / Outcome</h3><p>${escapeHtml(project.outcome)}</p></section>
       <section class="detail-block full"><h3>06 / Real-world relevance</h3><p>${escapeHtml(project.relevance)}</p></section>
-      <section class="detail-block full"><h3>07 / Evidence &amp; documentation</h3><p>Original screenshots extracted from your portfolio document. Select any image to view it at full size.</p><div class="evidence-grid">${evidence}</div></section>
-    </div>
-    <div class="modal-actions">
-      <span class="placeholder-link">${escapeHtml(project.repo)}</span>
-      <span class="placeholder-link">${escapeHtml(project.writeup)}</span>
-      <span class="placeholder-link">Technical documentation — add link when published</span>
-    </div>
-    <p class="modal-disclaimer">Only publish evidence you are authorized to share. Redact usernames, credentials, public IPs or other sensitive details where appropriate. Lab exercises should be clearly identified as lab work.</p>`;
+      <section class="detail-block full"><h3>07 / Evidence &amp; documentation</h3><p>Screenshots of documented evidence. Select any image to view it at full size.</p><div class="evidence-grid">${evidence}</div></section>
+    </div>`;
+    //<div class="modal-actions">
+      //<span class="placeholder-link">${escapeHtml(project.repo)}</span>
+      //<span class="placeholder-link">${escapeHtml(project.writeup)}</span>
+      //<span class="placeholder-link">Technical documentation — add link when published</span>
+    //</div>
+    //<p class="modal-disclaimer">Only publish evidence you are authorized to share. Redact usernames, credentials, public IPs or other sensitive details where appropriate. Lab exercises should be clearly identified as lab work.</p>`;
   modal.classList.add("open");
   modal.setAttribute("aria-hidden","false");
   document.body.classList.add("modal-open");
